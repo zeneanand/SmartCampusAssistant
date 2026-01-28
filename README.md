@@ -3,10 +3,9 @@ x# IDAI101-1000442-ZENE-SOPHIE-ANAND
 
 * **Course:** Artificial Intelligence: Real-World Applications and Implications
 * **CRS:** Artificial Intelligence
-* **Student:** Aditya Jitendra Kumar Sahani
-* **Grade:** 11th 
+* **Student:** Zene Sophie Anand
 * **School:** Aspee Nutan Academy 
-* **ID:** 1000414
+* **ID:** 1000442
 
 ---
 
